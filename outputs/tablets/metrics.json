@@ -1,0 +1,119 @@
+{
+  "n_rows": 661,
+  "n_train": 523,
+  "n_test": 138,
+  "models": {
+    "Linear Regression": {
+      "MAE": 13260.174993967259,
+      "MSE": 610041412.4305855,
+      "RMSE": 24699.016426379927,
+      "R2": 0.7108172446790315
+    },
+    "Random Forest": {
+      "MAE": 11775.761736252225,
+      "MSE": 435324668.6632618,
+      "RMSE": 20864.435498312956,
+      "R2": 0.7936396044956142
+    }
+  },
+  "best_model": "Random Forest",
+  "split": "grouped",
+  "proxy_eval": [
+    {
+      "need": "Entertainment / Streaming",
+      "condition": "screen >= 11 inch (in score, not independent)",
+      "budget": 39999,
+      "pool_size": 331,
+      "top5_share": 1.0,
+      "pool_share": 0.2326283987915408
+    },
+    {
+      "need": "Entertainment / Streaming",
+      "condition": "screen >= 11 inch (in score, not independent)",
+      "budget": 85999,
+      "pool_size": 498,
+      "top5_share": 1.0,
+      "pool_share": 0.3273092369477912
+    },
+    {
+      "need": "Entertainment / Streaming",
+      "condition": "screen >= 11 inch (in score, not independent)",
+      "budget": 122739,
+      "pool_size": 595,
+      "top5_share": 1.0,
+      "pool_share": 0.43025210084033616
+    },
+    {
+      "need": "Study / Note-taking",
+      "condition": "RAM >= 6 GB (in score, not independent)",
+      "budget": 39999,
+      "pool_size": 331,
+      "top5_share": 1.0,
+      "pool_share": 0.26586102719033233
+    },
+    {
+      "need": "Study / Note-taking",
+      "condition": "RAM >= 6 GB (in score, not independent)",
+      "budget": 85999,
+      "pool_size": 498,
+      "top5_share": 1.0,
+      "pool_share": 0.285140562248996
+    },
+    {
+      "need": "Study / Note-taking",
+      "condition": "RAM >= 6 GB (in score, not independent)",
+      "budget": 122739,
+      "pool_size": 595,
+      "top5_share": 1.0,
+      "pool_share": 0.31596638655462184
+    },
+    {
+      "need": "Video calls / Meetings",
+      "condition": "front camera >= 8 MP (in score, not independent)",
+      "budget": 39999,
+      "pool_size": 331,
+      "top5_share": 1.0,
+      "pool_share": 0.4199395770392749
+    },
+    {
+      "need": "Video calls / Meetings",
+      "condition": "front camera >= 8 MP (in score, not independent)",
+      "budget": 85999,
+      "pool_size": 498,
+      "top5_share": 1.0,
+      "pool_share": 0.5341365461847389
+    },
+    {
+      "need": "Video calls / Meetings",
+      "condition": "front camera >= 8 MP (in score, not independent)",
+      "budget": 122739,
+      "pool_size": 595,
+      "top5_share": 1.0,
+      "pool_share": 0.5697478991596638
+    },
+    {
+      "need": "Reading / Portable",
+      "condition": "screen <= 8.7 inch (in score, not independent)",
+      "budget": 39999,
+      "pool_size": 331,
+      "top5_share": 0.8,
+      "pool_share": 0.28700906344410876
+    },
+    {
+      "need": "Reading / Portable",
+      "condition": "screen <= 8.7 inch (in score, not independent)",
+      "budget": 85999,
+      "pool_size": 498,
+      "top5_share": 0.8,
+      "pool_share": 0.24497991967871485
+    },
+    {
+      "need": "Reading / Portable",
+      "condition": "screen <= 8.7 inch (in score, not independent)",
+      "budget": 122739,
+      "pool_size": 595,
+      "top5_share": 0.8,
+      "pool_share": 0.21008403361344538
+    }
+  ]
+}

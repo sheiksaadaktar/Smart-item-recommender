@@ -1,0 +1,95 @@
+{
+  "n_rows": 758,
+  "n_train": 606,
+  "n_test": 152,
+  "models": {
+    "Linear Regression": {
+      "MAE": 3898.19343355324,
+      "MSE": 77290735.56879373,
+      "RMSE": 8791.514975747566,
+      "R2": 0.8764012125176776
+    },
+    "Random Forest": {
+      "MAE": 4010.9365194373763,
+      "MSE": 87361269.54121427,
+      "RMSE": 9346.725070377019,
+      "R2": 0.8602970083186783
+    }
+  },
+  "best_model": "Linear Regression",
+  "split": "random",
+  "proxy_eval": [
+    {
+      "need": "Gaming",
+      "condition": "refresh rate >= 120 Hz (in score, not independent)",
+      "budget": 18999,
+      "pool_size": 384,
+      "top5_share": 1.0,
+      "pool_share": 0.5989583333333334
+    },
+    {
+      "need": "Gaming",
+      "condition": "refresh rate >= 120 Hz (in score, not independent)",
+      "budget": 29990,
+      "pool_size": 569,
+      "top5_share": 1.0,
+      "pool_share": 0.7240773286467487
+    },
+    {
+      "need": "Gaming",
+      "condition": "refresh rate >= 120 Hz (in score, not independent)",
+      "budget": 60449,
+      "pool_size": 682,
+      "top5_share": 1.0,
+      "pool_share": 0.7683284457478006
+    },
+    {
+      "need": "Camera / Photography",
+      "condition": "rear camera >= 50 MP (in score, not independent)",
+      "budget": 18999,
+      "pool_size": 384,
+      "top5_share": 1.0,
+      "pool_share": 0.75
+    },
+    {
+      "need": "Camera / Photography",
+      "condition": "rear camera >= 50 MP (in score, not independent)",
+      "budget": 29990,
+      "pool_size": 569,
+      "top5_share": 1.0,
+      "pool_share": 0.8312829525483304
+    },
+    {
+      "need": "Camera / Photography",
+      "condition": "rear camera >= 50 MP (in score, not independent)",
+      "budget": 60449,
+      "pool_size": 682,
+      "top5_share": 1.0,
+      "pool_share": 0.8548387096774194
+    },
+    {
+      "need": "Battery / Long usage",
+      "condition": "battery >= 5000 mAh (in score, not independent)",
+      "budget": 18999,
+      "pool_size": 384,
+      "top5_share": 1.0,
+      "pool_share": 0.984375
+    },
+    {
+      "need": "Battery / Long usage",
+      "condition": "battery >= 5000 mAh (in score, not independent)",
+      "budget": 29990,
+      "pool_size": 569,
+      "top5_share": 1.0,
+      "pool_share": 0.9771528998242531
+    },
+    {
+      "need": "Battery / Long usage",
+      "condition": "battery >= 5000 mAh (in score, not independent)",
+      "budget": 60449,
+      "pool_size": 682,
+      "top5_share": 1.0,
+      "pool_share": 0.9501466275659824
+    }
+  ]
+}
