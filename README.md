@@ -38,9 +38,9 @@ python -m streamlit run app.py
 `train.py` is optional because the trained models and results are included. Tested with Python 3.12.
 
 ## Datasets
-- Laptops Cleaned Dataset: https://github.com/abhinavflac/laptops-specs-dataset (licence: [FILL IN])
+- Laptops Cleaned Dataset: https://github.com/abhinavflac/laptops-specs-dataset (licence: licence not yet verified)
 - Smartphones Cleaned Dataset: https://github.com/abhinavflac/smartphone-specs-india (licence: CC0 per the repository)
-- Tablets_Cleaned_Data.csv (Flipkart listings): https://github.com/Sampathkumarpujari0806/price-determinants-of-tablets-in-the-Indian-Market-eda-webscrapping (licence: [FILL IN])
+- Tablets_Cleaned_Data.csv (Flipkart listings): https://github.com/Sampathkumarpujari0806/price-determinants-of-tablets-in-the-Indian-Market-eda-webscrapping (licence: licence not stated by the source)
 
 Download the CSVs into `data/` with the names used in `config.py` if you want to re-run `train.py`.
 
@@ -49,21 +49,7 @@ Download the CSVs into `data/` with the names used in `config.py` if you want to
 - The tablet data has no processor column. Camera quality is judged by megapixels only.
 
 ## Author
-[FILL IN: your name, roll number, college, course, instructor]
-
-requirements.txt
-pandas
-numpy
-matplotlib
-seaborn
-scikit-learn
-streamlit
-joblib
-
-For exact versions, run this in PowerShell and paste its output instead of the plain names:
-python -m pip freeze | findstr /i "pandas numpy scikit-learn streamlit matplotlib seaborn joblib"
-
-.gitignore
-__pycache__/
-*.pyc
-data/
+- Sheikh Saad
+- Roll no: 36455
+- Yenepoya School of Engineering and Technology
+- B.Tech AIML, 3rd year
